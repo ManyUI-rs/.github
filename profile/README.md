@@ -1,4 +1,9 @@
-# ManyUI-rs
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManyUI-rs/.github/main/brand/manyui-on-dark.svg">
+    <img alt="ManyUI-rs" src="https://raw.githubusercontent.com/ManyUI-rs/.github/main/brand/manyui-on-light.svg" width="370">
+  </picture>
+</h1>
 
 **Describe an interaction once, present it in every interface.**
 
